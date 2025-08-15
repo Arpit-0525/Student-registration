@@ -1,0 +1,15 @@
+# Student Registration System Dependencies
+# Install with: pip install -r requirements.txt
+
+# Image processing
+Pillow>=9.0.0
+
+# Excel file operations
+openpyxl>=3.0.0
+xlrd>=2.0.0
+
+# Note: tkinter is usually included with Python installation
+# If you need to install it separately, use your system's package manager
+# For Ubuntu/Debian: sudo apt-get install python3-tk
+# For CentOS/RHEL: sudo yum install tkinter
+# For Windows: Usually comes with Python installation
